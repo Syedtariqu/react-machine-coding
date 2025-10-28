@@ -1,0 +1,113 @@
+body {
+    background-color: #f8f9fb;
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    min-height: 100vh;
+    padding-top: 80px;
+}
+
+.heading {
+    font-size: 32px;
+    color: #2c3e50;
+    font-weight: 600;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.search-container {
+    position: relative;
+    width: 500px;
+    max-width: 90%;
+    box-sizing: border-box;
+}
+
+/* Input Styling */
+.search-container input {
+    width: 100%;
+    padding: 14px 18px;
+    border-radius: 10px;
+    border: 1.5px solid #ccc;
+    font-size: 18px;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    box-sizing: border-box;
+}
+
+/* Focus Effect */
+.search-container input:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 10px rgba(0, 123, 255, 0.2);
+    outline: none;
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+
+/* Dropdown List */
+.product-container {
+    position: absolute;
+    top: 100%;
+    width: 100%;
+    background: #fff;
+    border-radius: 0 0 10px 10px;
+    border: 1.5px solid #007bff;
+    border-top: none;
+    max-height: 300px;
+    overflow-y: auto;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+    z-index: 10;
+    box-sizing: border-box;
+}
+
+/* Individual Product Item */
+.product {
+    display: flex;
+    align-items: center;
+    padding: 10px 14px;
+    border-bottom: 1px solid #eee;
+    transition: background 0.3s ease;
+    cursor: pointer;
+}
+
+.product:last-child {
+    border-bottom: none;
+}
+
+.product:hover {
+    background-color: #f5faff;
+}
+
+/* Product Image */
+.product img {
+    width: 50px;
+    height: 50px;
+    border-radius: 6px;
+    object-fit: cover;
+    margin-right: 14px;
+}
+
+/* Product Info Text */
+.product-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.product-title {
+    font-size: 16px;
+    font-weight: 500;
+    color: #333;
+    margin: 0;
+}
+
+.product-price {
+    font-size: 14px;
+    color: #007bff;
+    margin: 3px 0 0 0;
+}
